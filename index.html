@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ko'chmas mulk e'lonlari va filtrlash tizimi</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <h1>Ko'chmas mulk e'lonlari portali</h1>
+    </header>
+
+    <main class="container">
+        <section class="filter-section">
+            <input type="text" id="searchInput" placeholder="Manzil yoki nom bo'yicha qidirish...">
+
+            <select id="typeFilter">
+                <option value="">Barcha turlar</option>
+                <option value="kvartira">Kvartira</option>
+                <option value="hovli">Hovli</option>
+            </select>
+
+            <select id="roomsFilter">
+                <option value="">Xonalar soni</option>
+                <option value="1">1 xonali</option>
+                <option value="2">2 xonali</option>
+                <option value="3">3 xonali</option>
+                <option value="4">4 xonali</option>
+                <option value="5">5+ xonali</option>
+            </select>
+                        <input type="number" id="minPrice" placeholder="Min narx">
+                        <input type="number" id="maxPrice" placeholder="Max narx">
+        </section>
+
+        <section class="add-section">
+            <h2>Yangi e'lon qo'shish</h2>
+            <form id="addForm">
+                <input type="text" id="title" placeholder="Sarlavha" required>
+                <input type="text" id="city" placeholder="Shahar" required>
+
+                <select id="type">
+                    <option value="kvartira">Kvartira</option>
+                    <option value="hovli">Hovli / Uy</option>
+                </select>
+
+                <input type="number" id="price" placeholder="Narx ($)" required>
+                <input type="number" id="rooms" placeholder="Xonalar soni" required>
+                <input type="text" id="phone" placeholder="Telefon:+998 77-048-79-80" required>
+
+                <button type="submit">Qo'shish</button>
+            </form>
+        </section>
+
+        <section id="propertiesList" class="properties-grid"></section>
+
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
